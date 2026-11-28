@@ -47,7 +47,7 @@ export class ClassParser {
   static parseClasses(source: string): ClassInfo[] {
     const ast = parse(source, {
       sourceType: "module",
-      plugins: ["typescript", "classProperties", "decorators-legacy"],
+      plugins: ["typescript", "decorators-legacy"],
       errorRecovery: false,
       ranges: false,
     });
@@ -87,7 +87,7 @@ export class ClassParser {
   static parseMethods(source: string): ParsedMethod[] {
     const ast = parse(source, {
       sourceType: "module",
-      plugins: ["typescript", "classProperties", "decorators-legacy"],
+      plugins: ["typescript", "decorators-legacy"],
       errorRecovery: false,
       ranges: false,
     });
